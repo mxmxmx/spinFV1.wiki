@@ -3,11 +3,11 @@
 
 ![bottom](https://c2.staticflickr.com/2/1712/25495086714_abb3d552ed_h.jpg)
 
-- note the middle pin (labelled `wet`) near `R7` / the vactrol: it's unused (connected to the one LDR leg of the vactrol), but this is where you *could* tap the buffered wet signal. 
+- note the middle pin (labelled `wet`) near `R7` / the vactrol: it's unused (connected to the one LDR leg of the vactrol), but this is where you *could* alternatively tap the (buffered) wet signal. 
 
 - the output amp is the standard non-inverting configuration, amplify to taste. i went for ~ 4x (grrr = 10k, fb = 33k), which works pretty ok. 
 
-- the caps near the power entry should be 22uF or more.
+- the caps near the power entry should be 22uF (25v+) or more.
 
 
 ### main board, top:
