@@ -16,9 +16,9 @@
 
 ### code:
 
-- the attiny + tact switch is assuming the role of the typical 8x switch you'd see with FV-1 boards; the [firmware](https://github.com/mxmxmx/spinFV1/blob/master/spin_attiny.ino) is simply cycling through the 8 programs. not very user-friendly but it does it's job. 
+- the attiny + tact switch is assuming the role of the typical 8x switch you'd see with FV-1 boards; the [firmware](https://github.com/mxmxmx/spinFV1/blob/master/spin_attiny.ino) is simply cycling through the 8 programs. not very user-friendly but does its job. 
 
-- programming the attiny is done with an ISP programmer or an arduino (which is what i did). for this to work, you'll need to use the **internal oscillator**, 1MHz will do.
+- programming the attiny: is done with an ISP programmer or an arduino (which is what i did). for this to work, you'll need to use the **internal oscillator**, 1MHz will do.
 
 - moving the spin code onto the eeprom: can be done with an arduino, too. the [example program](https://github.com/mxmxmx/spinFV1/tree/master/spin_eeprom_progmem) does just that. in this case, the actual code is stored in the flash: `const PROGMEM uint8_t image[]` (in diskimage.ino). to extract the binary from the spin HEX file, you'd do:
  
