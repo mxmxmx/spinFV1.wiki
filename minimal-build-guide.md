@@ -12,7 +12,7 @@
 
 ![top](https://c2.staticflickr.com/2/1570/25495238744_4a4e8ff9ee_h.jpg)
 
-- note the electrolytics are best put on the bottom side (other than what the silkscreen suggests); unless you use tall enough pin headers/sockets/standoffs.
+- note the electrolytics are best put on the bottom side (other than what the silkscreen suggests); unless, that is, you use tall enough pin headers/sockets/standoffs and/or use small enough caps.
 
 
 ### non-main board, bottom:
