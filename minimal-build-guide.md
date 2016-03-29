@@ -5,6 +5,8 @@
 
 - note the middle pin (labelled `wet`) near `R7` / the vactrol: it's unused (connected to the one LDR leg of the vactrol), but this is where you *could* tap the buffered wet signal. 
 
+- the output amp is the standard non-inverting configuration, amplify to taste. i went for ~ 4x (grrr = 10k, fb = 33k), which works pretty ok. 
+
 
 ### main board, top:
 
