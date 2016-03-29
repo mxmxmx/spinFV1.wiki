@@ -7,6 +7,8 @@
 
 - the output amp is the standard non-inverting configuration, amplify to taste. i went for ~ 4x (grrr = 10k, fb = 33k), which works pretty ok. 
 
+- the caps near the power entry should be 22uF or more.
+
 
 ### main board, top:
 
