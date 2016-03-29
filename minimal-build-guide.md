@@ -19,6 +19,10 @@
 
 ![non-main](https://c2.staticflickr.com/2/1718/26100157825_94494e009c_h.jpg)
 
+- absolutely make sure you solder the 2-pin socket (gnd and power for the attiny) BEFORE soldering the 2x4 socket. 
+
+- don't populate the pad labelled `1k*`, it doesn't serve a purpose (or to be precise, it could/can be used as the series output resistor if the vactrol mixer was omitted and the wet signal routed straight to the output jack).
+
 
 ### code:
 
