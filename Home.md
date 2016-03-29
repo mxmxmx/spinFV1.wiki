@@ -1,1 +1,1 @@
-Welcome to the spinFV1 wiki!
+see here: https://github.com/mxmxmx/spinFV1/wiki/minimal-build-guide
